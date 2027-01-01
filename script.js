@@ -62,9 +62,6 @@ const translations = {
   "STEPS": "PASOS",
   "Easy to": "Fácil de",
   "Get Started.": "comenzar.",
-  "Register": "Registrarse",
-  "Create an account with us using Google or Facebook.":
-    "Crea una cuenta con nosotros usando Google o Facebook.",
   "Download": "Descargar",
   "Browse and Download the template that you like from the marketplace.":
     "Busca y descarga la plantilla que prefieras desde el mercado.",
